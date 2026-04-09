@@ -7,4 +7,4 @@ use App\Http\Controllers\UserController;
 Route::get('/',[UserController::class,'index']);
 Route::get('/SignUp',[UserController::class,'SignUp']);
 
-Route::post('/SignUp',[UserController::class,'store'])->name('SignUp.submit');
+Route::post('/SignUp',[UserController::class,'UserCreate'])->name('UserCreate.create');

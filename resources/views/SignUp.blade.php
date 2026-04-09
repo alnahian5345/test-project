@@ -20,7 +20,7 @@
                 </div>
 
                 <div class="card-body">
-                    <form method="POST" action="{{ route('SignUp.submit') }}">
+                    <form method="POST" action="{{ route('UserCreate.create') }}">
 
                         {{-- Laravel CSRF --}}
                         @csrf
@@ -33,7 +33,7 @@
 
                         <div class="mb-3">
                             <label>Date of Birth</label>
-                            <input type="text" name="dob" class="form-control" placeholder="Enter Date of Birth">
+                            <input type="text" name="date_of_birth" class="form-control" placeholder="Enter Date of Birth">
                         </div>
 
 
