@@ -5,8 +5,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
 
 Route::get('/',[UserController::class,'index']);
+Route::get('/SignUp',[UserController::class,'SignUp']);
 
-//Route::get('/{name}',[Controllers\TestClass::class,'test']);
-//use App\Http\Controllers\UserController;
-
-//Route::get('/', [UserController::class, 'index']);
+Route::post('/SignUp',[UserController::class,'store'])->name('SignUp.submit');
