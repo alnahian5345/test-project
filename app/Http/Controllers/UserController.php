@@ -13,23 +13,17 @@ class UserController extends  Controller {
         return view('index');
     }
 
-
-
     public function SignUp(){
-        return view('SignUp');
+       return view('SignUp');
     }
 
     public function UserCreate(Request $request){
         $data = new User();
         $data->name = $request['name'];
         $data->date_of_birth = $request['date_of_birth'];
-        $data->gmail = $request['gamil'];
+        $data->gmail = $request['gmail'];
         $data->password = $request['password'];
-//        dd($data);
-        $data->save();
-//dd($data);
-        return $data;
-
+        return $data->save();
     }
 
 

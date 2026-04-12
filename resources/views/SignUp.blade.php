@@ -46,7 +46,7 @@
                         {{-- Password --}}
                         <div class="mb-3">
                             <label>Password</label>
-                            <input type="password" name="password" class="form-control" placeholder="Enter Password">
+                            <input type="text" name="password" class="form-control" placeholder="Enter Password">
                         </div>
 
                         <div class="d-grid">
